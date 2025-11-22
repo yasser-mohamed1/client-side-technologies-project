@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Furniture Store - Home</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-top-border">
+        <div class="container header-top">
+          <div class="contact-info">
+            <span>example@gmail.com</span>
+          </div>
+          <div class="top-icons">
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="#"><i class="fas fa-shopping-cart outline-icon"></i></a>
+            <a href="#" class="notification-icon">
+              <i class="fa-regular fa-comment"></i>
+              <span class="dot"></span>
+            </a>
+            <a href="#"><i class="far fa-heart"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <div class="logo-icons">
+            <img src="images/logoicons.png" alt="Furniture Logo" />
+          </div>
+        </a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="hamburger">
+          <i class="fas fa-bars"></i>
+        </label>
+
+        <nav class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="#">Shop</a>
+          <a href="#">Community</a>
+          <a href="#">Blog</a>
+          <a href="about.html">About</a>
+          <a href="#">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="signin.html" class="header-btn">Sign In</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="container hero">
+      <div class="hero-text">
+        <h1>Modern furniture store</h1>
+        <p>
+          Discover the best furniture with high quality here. Prepare your dream
+          house with one click.
+        </p>
+        <a href="#" class="btn btn-primary">Shop Now</a>
+      </div>
+      <div class="hero-image">
+        <img
+          src="images/0d12aa32ca9d8fe530047d8ca5ffb29b6d7f2a13.jpg"
+          alt="Modern Interior"
+          onerror="this.src='https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80'"
+        />
+      </div>
+    </section>
+
+    <section class="container categories">
+      <div class="cat-header">
+        <h2 class="section-title" style="margin-bottom: 0">Shop By Category</h2>
+        <div class="arrows">
+          <i
+            class="fas fa-arrow-left"
+            style="padding: 10px; background: #eee; border-radius: 50%"
+          ></i>
+          <i
+            class="fas fa-arrow-right"
+            style="
+              padding: 10px;
+              background: var(--accent-orange);
+              color: white;
+              border-radius: 50%;
+            "
+          ></i>
+        </div>
+      </div>
+      <div class="cat-list">
+        <div class="cat-item">
+          <img
+            src="images/Category.png"
+            alt="Sofa"
+            onerror="this.style.display='none'"
+          />
+        </div>
+        <div class="cat-item">
+          <img
+            src="images/Category.png"
+            alt="Sofa"
+            onerror="this.style.display='none'"
+          />
+        </div>
+        <div class="cat-item">
+          <img
+            src="images/Category.png"
+            alt="Sofa"
+            onerror="this.style.display='none'"
+          />
+        </div>
+        <div class="cat-item">
+          <img
+            src="images/Category.png"
+            alt="Sofa"
+            onerror="this.style.display='none'"
+          />
+        </div>
+        <div class="cat-item">
+          <img
+            src="images/Category.png"
+            alt="Sofa"
+            onerror="this.style.display='none'"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="container products-section">
+      <div class="products-header">
+        <h2 class="section-title" style="margin-bottom: 0">Best Selling</h2>
+        <a href="#" class="see-all-btn">See All</a>
+      </div>
+
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <div class="wishlist-icon"><i class="far fa-heart"></i></div>
+            <img
+              src="images/d2b84584ec69f750375a119fce712e2cdbdc1dcc.jpg"
+              alt="Orange Chair"
+              onerror="this.src='https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60'"
+            />
+          </div>
+          <div class="product-details">
+            <div class="product-title">Orange Chair</div>
+            <div class="product-meta">
+              <div class="rating-box">
+                <span class="rating-badge">
+                  <i class="fas fa-star"></i> 4.6
+                </span>
+                <span class="review-count">(200)</span>
+              </div>
+              <div class="price-box">
+                <span class="current-price">$500.00</span>
+                <span class="old-price">$600.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <div class="wishlist-icon"><i class="far fa-heart"></i></div>
+            <img
+              src="images/a4e0458d15648b97f8aa8bc241c15907d128f6ae.jpg"
+              alt="Comfort Chair"
+              onerror="this.src='https://images.unsplash.com/photo-1580480055273-228ff5388ef8?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60'"
+            />
+          </div>
+          <div class="product-details">
+            <div class="product-title">Comfort Chair</div>
+            <div class="product-meta">
+              <div class="rating-box">
+                <span class="rating-badge">
+                  <i class="fas fa-star"></i> 4.6
+                </span>
+                <span class="review-count">(200)</span>
+              </div>
+              <div class="price-box">
+                <span class="current-price">$420.00</span>
+                <span class="old-price">$600.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <div class="wishlist-icon"><i class="far fa-heart"></i></div>
+            <img
+              src="images/f8ff005cfc1e65a94b499ec3321d15143db4e2e8.jpg"
+              alt="Grey Chair"
+              onerror="this.src='https://images.unsplash.com/photo-1503602642458-2321114458ed?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60'"
+            />
+          </div>
+          <div class="product-details">
+            <div class="product-title">Grey Minimal Chair</div>
+            <div class="product-meta">
+              <div class="rating-box">
+                <span class="rating-badge">
+                  <i class="fas fa-star"></i> 4.6
+                </span>
+                <span class="review-count">(200)</span>
+              </div>
+              <div class="price-box">
+                <span class="current-price">$350.00</span>
+                <span class="old-price">$600.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <div class="wishlist-icon"><i class="far fa-heart"></i></div>
+            <img
+              src="images/78872728dc32f940eeca58c51e8ae60f09ec7873.jpg"
+              alt="White Chair"
+              onerror="this.src='https://images.unsplash.com/photo-1519947486511-4639940be43a?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60'"
+            />
+          </div>
+          <div class="product-details">
+            <div class="product-title">White Chair</div>
+            <div class="product-meta">
+              <div class="rating-box">
+                <span class="rating-badge">
+                  <i class="fas fa-star"></i> 4.6
+                </span>
+                <span class="review-count">(200)</span>
+              </div>
+              <div class="price-box">
+                <span class="current-price">$500.00</span>
+                <span class="old-price">$600.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container offers-section">
+      <h2 class="section-title">Special Offers</h2>
+      <div class="offers-grid">
+        <div class="offer-card">
+          <div class="offer-content">
+            <span class="offer-tag">Big Saving</span>
+            <h3>White Comfortable Chair</h3>
+            <span class="price">$429.00</span>
+            <button class="offer-btn">Buy Now</button>
+          </div>
+          <div class="offer-img">
+            <img
+              src="images/9a232fad780ab2688df64077cf525924ad3757cb.png"
+              alt="Offer Chair"
+            />
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <div class="offer-content">
+            <span class="offer-tag">Big Saving</span>
+            <h3>White Comfortable Chair</h3>
+            <span class="price">$429.00</span>
+            <button class="offer-btn">Buy Now</button>
+          </div>
+          <div class="offer-img">
+            <img
+              src="images/9a232fad780ab2688df64077cf525924ad3757cb.png"
+              alt="Offer Chair"
+            />
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <div class="offer-content">
+            <span class="offer-tag">Big Saving</span>
+            <h3>White Comfortable Chair</h3>
+            <span class="price">$429.00</span>
+            <button class="offer-btn">Buy Now</button>
+          </div>
+          <div class="offer-img">
+            <img
+              src="images/9a232fad780ab2688df64077cf525924ad3757cb.png"
+              alt="Offer Chair"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container products-section">
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <div class="wishlist-icon"><i class="far fa-heart"></i></div>
+            <img
+              src="images/d2b84584ec69f750375a119fce712e2cdbdc1dcc.jpg"
+              alt="Orange Chair"
+              onerror="this.src='https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60'"
+            />
+          </div>
+          <div class="product-details">
+            <div class="product-title">Orange Chair</div>
+            <div class="product-meta">
+              <div class="rating-box">
+                <span class="rating-badge">
+                  <i class="fas fa-star"></i> 4.6
+                </span>
+                <span class="review-count">(200)</span>
+              </div>
+              <div class="price-box">
+                <span class="current-price">$500.00</span>
+                <span class="old-price">$600.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <div class="wishlist-icon"><i class="far fa-heart"></i></div>
+            <img
+              src="images/d2b84584ec69f750375a119fce712e2cdbdc1dcc.jpg"
+              alt="Orange Chair"
+              onerror="this.src='https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60'"
+            />
+          </div>
+          <div class="product-details">
+            <div class="product-title">Orange Chair</div>
+            <div class="product-meta">
+              <div class="rating-box">
+                <span class="rating-badge">
+                  <i class="fas fa-star"></i> 4.6
+                </span>
+                <span class="review-count">(200)</span>
+              </div>
+              <div class="price-box">
+                <span class="current-price">$500.00</span>
+                <span class="old-price">$600.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <div class="wishlist-icon"><i class="far fa-heart"></i></div>
+            <img
+              src="images/d2b84584ec69f750375a119fce712e2cdbdc1dcc.jpg"
+              alt="Orange Chair"
+              onerror="this.src='https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60'"
+            />
+          </div>
+          <div class="product-details">
+            <div class="product-title">Orange Chair</div>
+            <div class="product-meta">
+              <div class="rating-box">
+                <span class="rating-badge">
+                  <i class="fas fa-star"></i> 4.6
+                </span>
+                <span class="review-count">(200)</span>
+              </div>
+              <div class="price-box">
+                <span class="current-price">$500.00</span>
+                <span class="old-price">$600.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <div class="wishlist-icon"><i class="far fa-heart"></i></div>
+            <img
+              src="images/d2b84584ec69f750375a119fce712e2cdbdc1dcc.jpg"
+              alt="Orange Chair"
+              onerror="this.src='https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60'"
+            />
+          </div>
+          <div class="product-details">
+            <div class="product-title">Orange Chair</div>
+            <div class="product-meta">
+              <div class="rating-box">
+                <span class="rating-badge">
+                  <i class="fas fa-star"></i> 4.6
+                </span>
+                <span class="review-count">(200)</span>
+              </div>
+              <div class="price-box">
+                <span class="current-price">$500.00</span>
+                <span class="old-price">$600.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container services-section">
+      <div class="services-header">
+        <h2 class="section-title">Services</h2>
+      </div>
+
+      <div class="services-layout-wrapper">
+        <div class="services-cards-grid">
+          <div class="service-card-new">
+            <div class="icon-wrapper">
+              <i class="fas fa-shipping-fast"></i>
+            </div>
+            <h4>Fast Shipping</h4>
+            <p>Free Delivery For<br />Order Over $100.00</p>
+          </div>
+
+          <div class="service-card-new">
+            <div class="icon-wrapper">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h4>Online Support</h4>
+            <p>Feel Free To Call Us &<br />Get Best Support.</p>
+          </div>
+
+          <div class="service-card-new">
+            <div class="icon-wrapper">
+              <i class="fas fa-gift"></i>
+            </div>
+            <h4>Gift Voucher</h4>
+            <p>Refer A Friend & Get<br />A Surprise Gifts.</p>
+          </div>
+
+          <div class="service-card-new">
+            <div class="icon-wrapper">
+              <i class="fas fa-lock"></i>
+            </div>
+            <h4>Secure Payment</h4>
+            <p>Safe & More Secure<br />Way To Pay Online.</p>
+          </div>
+        </div>
+
+        <div class="services-blue-block">
+          <div class="sofa-image-wrapper">
+            <img
+              src="images/485cddc210bd239a75c0c99bee07b8fc6789c162.png"
+              alt="Comfortable Sofa"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-col brand-col">
+          <div class="footer-logo">
+            <img src="images/logoicons.png" alt="Furniture Logo" />
+          </div>
+          <p class="footer-desc">
+            Lorem Ipsum is simply dummy text of the site.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Ismailia</span>
+            </li>
+            <li>
+              <i class="fas fa-phone-alt"></i>
+              <span>01234567890</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span>example@gmail.com</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul class="footer-links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">All Products</a></li>
+            <li><a href="#">Login</a></li>
+            <li><a href="#">Community</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Categories</h3>
+          <div class="categories-grid">
+            <a href="#">Sofas</a>
+            <a href="#">Tables</a>
+            <a href="#">Lamps</a>
+            <a href="#">Doors</a>
+            <a href="#">Chairs</a>
+            <a href="#">Drawers</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Customer Care</h3>
+          <ul class="footer-links">
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">Live Chat</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container">
+        <hr class="footer-divider" />
+      </div>
+
+      <div class="container footer-bottom">
+        <div class="copyright-text">
+          <i class="far fa-copyright"></i> 2023, All Rights are Reserved
+        </div>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <a href="#" class="scroll-top-btn">
+        <i class="fas fa-chevron-up"></i>
+      </a>
+    </footer>
+  </body>
+</html>
